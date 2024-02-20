@@ -1,6 +1,8 @@
 **Gerenciamento de Custos do Azure**
 
-[Documentação de Gerenciamento de Custos + Cobrança do Azure](https://docs.microsoft.com/pt-br/azure/cost-management-billing/) <br>
+[Doc de Gerenciamento de Custos + Cobrança do Azure](https://docs.microsoft.com/pt-br/azure/cost-management-billing/) <br>
+[Doc FinOps](https://learn.microsoft.com/pt-br/azure/cost-management-billing/finops/) <br>
+
 [Série de Máquina Virtual](https://azure.microsoft.com/pt-br/pricing/details/virtual-machines/series/) <br>
 [Preços das máquinas virtuais do Windows](https://azure.microsoft.com/pt-br/pricing/details/virtual-machines/windows/) - [[Valor de custo de VM por região ]]<br>
 [O que é o Gerenciamento de Custos do Azure + Cobrança?](https://docs.microsoft.com/pt-br/azure/cost-management-billing/cost-management-billing-overview) <br>
