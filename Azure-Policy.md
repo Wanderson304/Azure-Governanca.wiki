@@ -10,5 +10,4 @@
 [Azure Policy Insights & Multi-tag Demo via Azure Policy](https://www.youtube.com/watch?v=EfAiITcExK0) <br>
 [Implementação de hierarquia, políticas e governança no Azure | Maratona Azure Expert](https://www.youtube.com/watch?v=gipgtGFMbzM) <br>
 [Configurando Azure Policy](https://www.youtube.com/watch?v=dWMb0qykjho) <br>
-
-
+[Estrutura de atribuição de política do Azure](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/assignment-structure) <br>
